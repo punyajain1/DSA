@@ -12,7 +12,7 @@ public:
         ListNode* d1 = headA;
         ListNode* d2 = headB;
         while(d1!=d2) {
-            d1=(d1 == NULL)? headB : d1->next;
+            d1=(d1 == NULL)? headB : d1->next;// basically if we reach end then we change the head such that they will meet at the merging point
             d2=(d2 == NULL)? headA : d2->next;
         }
         return d1;
