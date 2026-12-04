@@ -13,8 +13,8 @@ public:
     ListNode* middleNode(ListNode* head) {
         ListNode* s=head;
         ListNode* f=head;
-        while(f!=nullptr and f->next!=nullptr){
-            f=f->next->next;
+        while(f!=nullptr && f->next!=nullptr){
+            f=f->next->next;// moves by speed of 2 so when the s will reach middle , it will always reach ether end or past it
             s=s->next;
         }
         return s;
