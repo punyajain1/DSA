@@ -9,21 +9,21 @@
 class Solution {
 public:
     ListNode *detectCycle(ListNode *head) {
-        ListNode *slow = head;
-        ListNode *fast = head;
-
-        while(fast!=nullptr && fast->next!=nullptr){
-            fast=fast->next->next;
+        ListNode* slow=head;
+        ListNode* fast=head;
+        while(fast !=NULL && fast->next !=NULL){
             slow=slow->next;
+            fast=fast->next->next;
             if(slow==fast){
+                //reset slow pointer to head and keep fast pointer at the meeting node. Move both pointers one step at a time. The meeting node in the second phase is the cycle entry, based on equal distance from head to entry and from meeting point to entry modulo cycle length
                 slow=head;
-                while(slow != fast){
+                while(slow!=fast){
                     slow=slow->next;
                     fast=fast->next;
                 }
                 return slow;
             }
         }
-        return nullptr;
+        return NULL;
     }
 };
