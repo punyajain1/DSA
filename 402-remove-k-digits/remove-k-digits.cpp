@@ -29,7 +29,6 @@ public:
         if (start == result.size()) {
             return "0";
         }
- 
         return result.substr(start);
     }
 };
