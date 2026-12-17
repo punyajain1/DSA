@@ -1,14 +1,16 @@
 class Solution {
 public:
     bool canJump(vector<int>& nums) {
-        int a=0;
-        for(int i=0;i<nums.size();i++){
-            if(i>a){
+        //we will check arry from where we can reach end,we treverse it by using a verialbe a which will keep count of farthest we can go , there can be multiple as we use greedy for this 
+        int a = 0;
+        for (int i = 0; i < nums.size(); i++) {
+            if (i>a){// if farthest goes behind current index
                 return false;
             }
-            a=max(a,i+nums[i]);
+            a = max(a, i + nums[i]);
             if(a>=nums.size()-1) return true;
         }
+ 
         return true;
     }
 };
