@@ -12,5 +12,6 @@ public:
             }
         }
         return pq.empty() ? 0 : pq.top();
+        //push stone in pq ,it automaitcally sorts it , pick top tow and smash , if remain return it else 0
     }
 };
