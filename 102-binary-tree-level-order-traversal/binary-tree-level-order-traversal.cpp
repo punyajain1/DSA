@@ -20,6 +20,7 @@ public:
         ans[level].push_back(root->val);
         solve(root->left,level+1);
         solve(root->right,level+1);
+        //saving all nodes of a perticulare level in array starting from left 
     }
     vector<vector<int>> levelOrder(TreeNode* root) {
         solve(root,0);
